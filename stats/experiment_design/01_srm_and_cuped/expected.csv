@@ -1,0 +1,2 @@
+experiment_id,n_control_assigned,n_treatment_assigned,srm_p_value,srm_result,n_control_analyzed,n_treatment_analyzed,mean_post_control,mean_post_treatment,raw_lift,raw_relative_lift,theta,cuped_lift,cuped_relative_lift
+line_increase_2024,200,200,1.0,pass,200,200,330.37,357.66,27.29,0.0826,0.9674,15.85,0.048

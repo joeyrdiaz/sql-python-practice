@@ -1,0 +1,3 @@
+experiment_id,name,start_date,end_date,metric
+line_increase_2024,Credit line increase test,2024-04-01,2024-06-30,monthly_spend
+fees_reminder_2024,Fee reminder email test,2024-07-01,2024-08-31,monthly_spend
