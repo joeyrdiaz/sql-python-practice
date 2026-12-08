@@ -19,14 +19,15 @@ Templates are in [`_templates/`](_templates/). Copy them when you start a backlo
 
 | Status | Count |
 |---|---|
-| Worked examples | 6 |
+| Worked examples | 7 |
 | Backlog, statements only | 40 |
-| Open | 39 |
+| Open | 38 |
 
 | Folder | Topic | Problem | Status |
 |---|---|---|---|
 | [sql/window_functions/01_rolling_default_rate](sql/window_functions/01_rolling_default_rate/) | SQL window functions | Trailing three month default rate by grade, loan weighted, on a complete calendar spine | Example |
 | [sql/window_functions/02_time_between_loans](sql/window_functions/02_time_between_loans/) | SQL window functions | Days between each loan and the prior one for repeat borrowers (LAG) | Walkthrough |
+| [sql/window_functions/03_running_on_time_rate](sql/window_functions/03_running_on_time_rate/) | SQL window functions | Running share of on time payments per loan with an explicit ROWS frame | Walkthrough |
 | [sql/joins/01_silent_current_loans](sql/joins/01_silent_current_loans/) | SQL joins | Current loans with no payment in the last 60 days (anti join) | Example |
 | [python/pandas/01_vintage_curves](python/pandas/01_vintage_curves/) | Python and pandas | Cumulative default curves by vintage year and grade, only for fully seasoned months | Example |
 | [stats/experiment_design/01_srm_and_cuped](stats/experiment_design/01_srm_and_cuped/) | Experiment design | Sample ratio mismatch check, then CUPED lift for a credit line test | Example |
