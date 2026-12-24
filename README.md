@@ -19,9 +19,9 @@ Templates are in [`_templates/`](_templates/). Copy them when you start a backlo
 
 | Status | Count |
 |---|---|
-| Worked examples | 10 |
+| Worked examples | 11 |
 | Backlog, statements only | 40 |
-| Open | 35 |
+| Open | 34 |
 
 | Folder | Topic | Problem | Status |
 |---|---|---|---|
@@ -33,6 +33,7 @@ Templates are in [`_templates/`](_templates/). Copy them when you start a backlo
 | [sql/joins/02_applications_that_never_became_a_loan](sql/joins/02_applications_that_never_became_a_loan/) | SQL joins | Applications that never became a loan (anti join), pending excluded, approved take up gap | Walkthrough |
 | [sql/optimization/01_latest_payment_per_2024_loan_without_a_correlated_subquery](sql/optimization/01_latest_payment_per_2024_loan_without_a_correlated_subquery/) | SQL optimization | Latest payment per 2024 loan, correlated subquery rewritten with QUALIFY, loans with no payments kept, EXPLAIN comparison | Walkthrough |
 | [python/pandas/01_vintage_curves](python/pandas/01_vintage_curves/) | Python and pandas | Cumulative default curves by vintage year and grade, only for fully seasoned months | Example |
+| [python/pandas/02_cohort_payment_retention](python/pandas/02_cohort_payment_retention/) | Python and pandas | Cohort payment retention at months 0, 1, 3, 6, and 12 for customers whose first loan was in 2022 or 2023, only fully observed months | Walkthrough |
 | [stats/experiment_design/01_srm_and_cuped](stats/experiment_design/01_srm_and_cuped/) | Experiment design | Sample ratio mismatch check, then CUPED lift for a credit line test | Example |
 | [metrics/definitions/01_default_rate_definitions](metrics/definitions/01_default_rate_definitions/) | Metric definitions | First payment default, ever 90 DPD, and lifetime charge off on one 2023 cohort | Example |
 
