@@ -19,9 +19,9 @@ Templates are in [`_templates/`](_templates/). Copy them when you start a backlo
 
 | Status | Count |
 |---|---|
-| Worked examples | 11 |
+| Worked examples | 12 |
 | Backlog, statements only | 40 |
-| Open | 34 |
+| Open | 33 |
 
 | Folder | Topic | Problem | Status |
 |---|---|---|---|
@@ -29,6 +29,7 @@ Templates are in [`_templates/`](_templates/). Copy them when you start a backlo
 | [sql/window_functions/02_time_between_loans](sql/window_functions/02_time_between_loans/) | SQL window functions | Days between each loan and the prior one for repeat borrowers (LAG) | Walkthrough |
 | [sql/window_functions/03_running_on_time_rate](sql/window_functions/03_running_on_time_rate/) | SQL window functions | Running share of on time payments per loan with an explicit ROWS frame | Walkthrough |
 | [sql/window_functions/04_first_and_last_payment](sql/window_functions/04_first_and_last_payment/) | SQL window functions | First and last payment on each 2023 loan with FIRST_VALUE and LAST_VALUE, explicit LAST_VALUE frame, loans with no payments kept | Walkthrough |
+| [sql/window_functions/05_month_over_month_change_in_originations_by_state](sql/window_functions/05_month_over_month_change_in_originations_by_state/) | SQL window functions | Month over month change in originations by state (LAG) on a complete calendar spine, zero months kept | Walkthrough |
 | [sql/joins/01_silent_current_loans](sql/joins/01_silent_current_loans/) | SQL joins | Current loans with no payment in the last 60 days (anti join) | Example |
 | [sql/joins/02_applications_that_never_became_a_loan](sql/joins/02_applications_that_never_became_a_loan/) | SQL joins | Applications that never became a loan (anti join), pending excluded, approved take up gap | Walkthrough |
 | [sql/optimization/01_latest_payment_per_2024_loan_without_a_correlated_subquery](sql/optimization/01_latest_payment_per_2024_loan_without_a_correlated_subquery/) | SQL optimization | Latest payment per 2024 loan, correlated subquery rewritten with QUALIFY, loans with no payments kept, EXPLAIN comparison | Walkthrough |
